@@ -1,3 +1,10 @@
+# THIS LIST IS **EXTREMELY OUT OF DATE** AND CONTAINS MANY INCORRECT ITEMS
+IF YOU WANT TO KNOW ALL THE PERMISSION NODES IN MCMMO REFER TO THIS FILE WHICH CONTAINS THEM ALL
+https://github.com/mcMMO-Dev/mcMMO/blob/master/src/main/resources/plugin.yml
+
+
+
+
 This list covers every permission explicitly or implicitly used by mcMMO. Within, you will find detailed explanations of each permissions' effects, as well as a list of permissions with children, and what those children are. Each list is in fully alphabetical order, which should allow for easy perusal.
 
 ## A Note on PermissionsEx
