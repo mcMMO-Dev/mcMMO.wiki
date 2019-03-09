@@ -1,3 +1,11 @@
+**INFORMATION HERE IS OUT OF DATE!**
+
+REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
+
+https://www.mcmmo.org
+
+REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
+
 # Welcome to the mcMMO wiki!
 
 
