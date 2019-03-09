@@ -1,3 +1,13 @@
+**INFORMATION HERE IS OUT OF DATE!**
+
+REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
+
+https://www.mcmmo.org (Official mcMMO Website)
+
+https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/ (Spigot Resource Page / Download)
+
+REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
+
 ## About mcMMO and permissions
 mcMMO has tons of cool features, so you might be confused as to what permissions you should grant default users and admins. Well it's actually really easy!   
 [[List Of Permissions]]
