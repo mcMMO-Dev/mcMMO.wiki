@@ -1,3 +1,13 @@
+**INFORMATION HERE IS OUT OF DATE!**
+
+REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
+
+https://www.mcmmo.org (Official mcMMO Website)
+
+https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/ (Spigot Resource Page / Download)
+
+REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
+
 ##
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
