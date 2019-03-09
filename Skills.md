@@ -2,7 +2,9 @@
 
 REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
 
-https://www.mcmmo.org
+https://www.mcmmo.org (Official mcMMO Website)
+
+https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/ (Spigot Resource Page / Download)
 
 REFER TO THE MCMMO WEBSITE FOR A NEW WIKI!
 
