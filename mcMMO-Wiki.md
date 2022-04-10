@@ -1,0 +1,1 @@
+The mcMMO wiki is currently being setup
